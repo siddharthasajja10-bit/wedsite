@@ -1,0 +1,52 @@
+<html>
+    <head>
+        <title>KL website</title>
+        <link rel="icon" type="image/x-icon" href="images/logo.png"/>
+        <link rel="stylesheet" href="index.css"/>
+    </head>
+    <body>
+        <header>
+            <div>
+            <label>KL website</label>
+            <span>welcome to my basic website</span>
+            </div>
+            <nav>
+                <u1>
+                    <li><a onclick="navigateSection('s1')">Home</a></li>
+                    <li><a onclick="navigateSection('s2')">about</a></li>
+                    <li><a onclick ="navigateSection('s3')">servicse</a></li>
+                    <li><a onclick="navigateSection('s4')">contact</a></li>
+
+                </u1>
+            </nav>
+        </header>
+        <section id="s1">
+            <div>
+                <h1>Home page</h1>
+            </div>
+        </section>
+         <section id="s2">
+            <div>
+                <h1>about page</h1>
+            </div>
+        </section>
+        <section id="s3">
+            <div>
+                <h1>servicse page</h1>
+            </div>
+        </section>
+        <section id="s4">
+            <div>
+                <h1>contact page</h1>
+            </div>
+        </section>
+        <footer>coperight @ 2025, All right reserved.</footer>
+    </body>
+    <script>
+        function navigateSection (id)
+        {
+            //alert(id);
+            document.getElementById(id).scrollIntoView({behavior: 'smooth'});
+        }
+    </script>
+</html>
